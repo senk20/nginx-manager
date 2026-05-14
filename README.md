@@ -508,50 +508,6 @@ Check certificate:
 ```bash
 certbot certificates
 ```
-
----
-
-# Security Recommendations
-
-Recommended additions:
-
-- fail2ban
-- ufw firewall
-- rate limiting
-- security headers
-- Cloudflare proxy
-- automatic backups
-
----
-
-# Recommended Future Enhancements
-
-Potential improvements:
-
-- HTTP/3 support
-- Wildcard SSL
-- Cloudflare DNS validation
-- Docker auto-discovery
-- YAML/JSON driven configs
-- Load balancing
-- Canary deployments
-- Blue/Green deployments
-- Multi-upstream proxying
-- WebSocket templates
-- TUI interface using dialog
-- Monitoring integration
-- Backup/restore
-- GeoIP blocking
-- WAF integration
-
----
-
-# License
-
-MIT License
-
-Use freely for personal or commercial purposes.
-
 ---
 
 # Author Notes
